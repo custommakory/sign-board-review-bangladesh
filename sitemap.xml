@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Placeholder domain: replace with the live domain at deployment. -->
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cm-signboard-review.github.io/index.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/compare.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/pitfalls.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/guide.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/choosing.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/price-notes.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/materials.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/care.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/about.html</loc></url>
-  <url><loc>https://cm-signboard-review.github.io/contact.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/index.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/compare.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/pitfalls.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/sign-board-review-guide.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/choosing.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/price-notes.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/materials.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/care.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/about.html</loc></url>
+  <url><loc>https://custommakory.github.io/sign-board-review-bangladesh/contact.html</loc></url>
 </urlset>
